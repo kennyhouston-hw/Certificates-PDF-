@@ -9,14 +9,60 @@ levels:
   - id: beginner
     skills:
       ru:
-        - основы редактора Krita/IbisPaint
-        - "работа с\_кистями"
-        - основы композиции, теории света, объем
-        - "техники рисования: масло, гуашь, акварель"
-        - "создание портретов и\_персонажей"
+        - основы цифрового рисования;
+        - свет, тень и объём; 
+        - основы композиции;
+        - виды контраста;
+        - воздушная перспектива; 
+        - живописные техники.
       en:
-        - Krita/IbisPaint editor basics
-        - working with brushes
-        - composition basics, light theory, volume
-        - "painting techniques: oil, gouache, watercolor"
-        - creating portraits and characters
+        - fundamentals of digital drawing; 
+        - light, shadow, and volume;
+        - fundamentals of composition;
+        - types of contrast; 
+        - atmospheric perspective;
+        - painting techniques.
+  - id: basic
+    skills:
+      ru:
+        - ракурсы головы персонажа;
+        - черты лица и эмоции;
+        - волосы и причёски;
+        - фигура и характер персонажа;
+        - дизайн костюма персонажа.
+      en:
+        - character head from different angles;
+        - facial features and emotions;
+        - hair and hairstyles;
+        - drawing the character figure and conveying personality;
+        - character costume design.
+  - id: intermediate
+    skills:
+      ru:
+        - основы интерьерной композиции;
+        - "материалы и\_текстуры;"
+        - "перспектива в\_интерьере;"
+        - "деревья и\_окружение;"
+        - "городской скетч: цвет и\_атмосфера;"
+        - "перспектива в\_архитектуре."
+      en:
+        - fundamentals of interior composition;
+        - materials and textures;
+        - one-point and two-point perspective in interiors;
+        - trees and environment; 
+        - "urban sketching: color and atmosphere;"
+        - one-point and two-point perspective in architecture.
+  - id: advanced
+    skills:
+      ru:
+        - основы 2D-анимации;
+        - "эффекты появления и\_исчезновения;"
+        - магические эффекты;
+        - "анимация походки и\_действий персонажа;"
+        - анимация эмоций персонажа.
+      en:
+        - fundamentals of 2D animation;
+        - fade-in and fade-out effects;
+        - magical effects;
+        - character walk cycles and actions; 
+        - character emotion animation.

@@ -15,8 +15,8 @@ levels:
         - эффекты, текст, иконки
         - жанры иллюстраций
       en:
-        - "the\_basics of the\_Figma editor: stroke, shape, layer"
-        - composition basics
-        - contrast, color contrast
-        - effects, text
-        - genres of illustrations
+        - "Figma fundamentals: strokes, shapes, and layers"
+        - composition fundamental
+        - contrast and color contrast
+        - effects, typography, and animation
+        - illustration genres
